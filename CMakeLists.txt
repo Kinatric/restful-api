@@ -43,13 +43,13 @@ install(FILES "$<TARGET_FILE:kinatric::ddsc>" "$<TARGET_FILE:kinatric::ddscxx>" 
 install(DIRECTORY web/ DESTINATION web)
 install(FILES config/kinatric_httpd.example.json DESTINATION config)
 install(FILES README.md LICENSE LICENSING.md THIRD_PARTY_NOTICES.md DESTINATION .)
-install(DIRECTORY LICENSES/ DESTINATION LICENSES)
+install(DIRECTORY licenses/ DESTINATION licenses)
 install(FILES
   "${KINATRIC_PACKAGE_ROOT}/LICENSING.md"
   "${KINATRIC_PACKAGE_ROOT}/THIRD_PARTY_NOTICES.md"
   DESTINATION licenses/kinatric-sdk)
 install(FILES "${KINATRIC_PACKAGE_ROOT}/LICENSE" DESTINATION licenses/kinatric-sdk)
-install(DIRECTORY "${KINATRIC_PACKAGE_ROOT}/LICENSES/" DESTINATION licenses/kinatric-sdk/LICENSES)
+install(DIRECTORY "${KINATRIC_PACKAGE_ROOT}/licenses/" DESTINATION licenses/kinatric-sdk/licenses)
 install(FILES "${KINATRIC_PACKAGE_ROOT}/LICENSE" DESTINATION licenses RENAME Kinatric-SDK-LICENSE)
 set(sdk_licenses "${KINATRIC_PACKAGE_ROOT}/thirdparty/licenses")
 install(FILES
