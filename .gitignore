@@ -1,0 +1,20 @@
+# Local IDE settings and credentials
+/.idea/
+/.run/
+/.local/
+/CMakeUserPresets.json
+/config/kinatric_httpd.json
+/kinatric_httpd.json
+
+# CMake output and generated release packages
+/cmake-build-*/
+/build/
+/dist/
+/releases/
+/CMakeCache.txt
+/CMakeFiles/
+/cmake_install.cmake
+/install_manifest.txt
+/build.ninja
+/.ninja_deps
+/.ninja_log

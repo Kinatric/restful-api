@@ -1,0 +1,5 @@
+/deploy/*.sh text eol=lf
+/deploy/*.service text eol=lf
+
+# Preserve the vendored release bytes covered by its SHA-256 manifest.
+/thirdparty/kinatric_sdk/** -text

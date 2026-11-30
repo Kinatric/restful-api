@@ -1,0 +1,20 @@
+[Unit]
+Description=kinatric_httpd
+ConditionPathExists=/etc/kinatric/kinatric_httpd.json
+After=network-online.target kinatric_gateway.service
+
+[Service]
+Type=exec
+User=@USER@
+Group=@GROUP@
+WorkingDirectory=/opt/kinatric_httpd
+UnsetEnvironment=LD_LIBRARY_PATH
+ExecStart=/opt/kinatric_httpd/bin/kinatric_httpd --config /etc/kinatric/kinatric_httpd.json
+Restart=on-failure
+RestartSec=2
+NoNewPrivileges=true
+PrivateTmp=true
+TasksMax=96
+
+[Install]
+WantedBy=multi-user.target
