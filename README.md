@@ -42,3 +42,7 @@ sudoedit /etc/kinatric/kinatric_httpd.json
 sudo systemctl restart kinatric_httpd.service
 sudo journalctl -u kinatric_httpd.service -n 30 --no-pager
 ```
+
+## Licensing policy
+
+Kinatric-owned software is licensed under **GPL-3.0-or-later**. See [LICENSING.md](LICENSING.md), [LICENSE](LICENSE), and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for scope and upstream notices.
